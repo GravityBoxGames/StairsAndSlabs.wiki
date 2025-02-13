@@ -7,6 +7,17 @@ All stairs and slab are reversible and can be crafted back into their base block
 
 <br>
 
+# 🪙 Copper Blocks
+Copper stairs and slabs added in this mod** behave exactly like vanilla Copper blocks in Minecraft**. They **oxidize over time** when exposed to the elements and must be **waxed with Honeycomb** to stop the process. Waxed blocks can be scraped off using an axe to remove the wax and restart oxidation.
+
+Additionally, you can craft waxed Copper blocks directly in the crafting table by combining Copper blocks and Honeycomb.
+
+<br>
+
+![WaxingCopperStairs4](https://github.com/user-attachments/assets/3632b158-c93b-421e-b0b8-d25ef104f35e)
+
+<br>
+
 # 🧱 Stairs
 
 ![StairsandSlabs_Visual2](https://github.com/user-attachments/assets/0dff5683-91b1-4f0b-8e64-1bcdd772eb48)
