@@ -1,13 +1,11 @@
 # Welcome to the Enhanced Stairs & Slabs Mod Wiki !  
 
-This is the official wiki for the **Enhanced Stairs & Slabs** Mod, a Minecraft Java expansion that introduces new building blocks crafted from various vanilla Minecraft blocks.  
-   
-![StairsandSlabs_Visual2](https://github.com/user-attachments/assets/8330ebfb-e332-41f8-a4a3-9b3b3b4947f9)  
- 
 ## 🛡️ About the Mod  
-The goal of this mod is to introduce **new stairs and slabs for vanilla blocks** that currently lack these variations, unlocking **more decorative possibilities** and new ways to **express your creativity**!
+This is the official wiki for the **Enhanced Stairs & Slabs** Mod, a Minecraft Java expansion that introduces new building blocks crafted from various vanilla Minecraft blocks.  
 
 Additionally, this mod adds stairs and slabs for special blocks like **Glowstone and Redstone**, allowing you to create **light-emitting or redstone-active builds** with greater flexibility.
+   
+![StairsandSlabs_Visual2](https://github.com/user-attachments/assets/8330ebfb-e332-41f8-a4a3-9b3b3b4947f9)  
 
 <br>  
 
