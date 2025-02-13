@@ -9,6 +9,10 @@ All stairs and slab are reversible and can be crafted back into their base block
 
 # 🧱 Stairs
 
+![StairsandSlabs_Visual2](https://github.com/user-attachments/assets/0dff5683-91b1-4f0b-8e64-1bcdd772eb48)
+
+<br>
+
 ![Recipe_Stair01](https://github.com/user-attachments/assets/cc111d05-c4a1-498c-ab63-d970bdb61caf)
 
 <br>
@@ -23,6 +27,8 @@ All stairs and slab are reversible and can be crafted back into their base block
 
 
 # 🧱 Slabs
+
+![StairsAndSlabs_Visual3](https://github.com/user-attachments/assets/ee1405b1-64b0-424d-a253-6ea1cc8eb6fd)
 
 ![Recipe_Slab01](https://github.com/user-attachments/assets/bdc9ffaf-819c-491e-8a68-0dd08470bf41)
 
