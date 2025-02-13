@@ -25,10 +25,11 @@ You can explore this wiki for crafting recipes and compatibility details !
 <br>  
 
 ## 📃 Table Of Content    
-- [Item list]()  
-- [Crafting recipes]()
-- [Known Issues]()
-- [Installatin & Compatibility]()
+- [Item list](https://github.com/GravityBoxGames/StairsAndSlabs/wiki/Item-List)  
+- [Crafting recipes](https://github.com/GravityBoxGames/StairsAndSlabs/wiki/Crafting-Recipe)
+- [Advancements](https://github.com/GravityBoxGames/StairsAndSlabs/wiki/Advancements)
+- [Known Issues](https://github.com/GravityBoxGames/StairsAndSlabs/wiki/Known-Issues)
+- [Installatin & Compatibility](https://github.com/GravityBoxGames/StairsAndSlabs/wiki/Install-and-compatibility)
 
 <br> 
 
