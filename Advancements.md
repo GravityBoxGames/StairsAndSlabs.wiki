@@ -1,5 +1,5 @@
-On this page, you’ll find all the crafting recipes added by this mod.
-If you're looking to craft a specific item, just take a quick look here!
+Discover all the new advancements added by this mod on this page.
+
 
 # 🏆 Advancements
 
