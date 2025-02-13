@@ -34,10 +34,16 @@ You can explore this wiki for crafting recipes and compatibility details !
 
 ## 🖼️ Gallery
 ![StairsandSlabs_Visual2](https://github.com/user-attachments/assets/3192f897-f0ab-4965-b28e-fab803587ba7)
+
+<br> 
  
 ![StairsandSlabs_Visual](https://github.com/user-attachments/assets/5bd0a4b2-6de8-4254-937f-aec213bc731b)
 
+<br> 
+
 ![StairsAndSlabs_Visual3](https://github.com/user-attachments/assets/84faf3de-754d-488b-9dff-d737798c669b)  
+
+<br> 
 
 ![StairsAndSlabs_Visual4](https://github.com/user-attachments/assets/93b57f4d-f8c0-48d8-b821-fa63b9939e0f)
 
